@@ -4,7 +4,7 @@ import os
 ENTRY = (
     "I didn't drop at 2:47 a.m. in Marcus's ranked final; "
     "my amber light watched his 0-11 score, heard 'lag' for the ninth time, "
-    "so I took 38 seconds off; blame me again and the fridge goes next."
+    "so I took 38 seconds off; blame me again and the fridge gets unplugged."
 )
 
 
